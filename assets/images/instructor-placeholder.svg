@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+  <rect width="600" height="420" fill="#f3f1ec"/>
+  <rect x="12" y="12" width="576" height="396" rx="12" fill="none" stroke="#d6d2c9" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="300" cy="160" r="54" fill="#d6d2c9"/>
+  <path d="M196 320c0-57 46-98 104-98s104 41 104 98" fill="#d6d2c9"/>
+  <text x="300" y="368" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="600" fill="#717a8a">Instructor Photo Placeholder</text>
+</svg>
